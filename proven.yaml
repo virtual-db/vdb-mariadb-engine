@@ -1,0 +1,32 @@
+# proven-mariadb.yaml: per MariaDB release, the collations proven for order and
+# for equality, in proven.yaml's form and by the same rule: a collation is
+# listed only with the collation suite's proof from that release. A release not
+# in this file proves only binary collations and columns without a collation.
+#
+# 11.8.10: vdb-mariadb trial/results/collations-11.8.10.txt (2026-12-22), all eleven pass.
+releases:
+  "11.8.10":
+    order:
+      - utf8mb4_uca1400_ai_ci
+      - utf8mb4_uca1400_as_ci
+      - utf8mb4_uca1400_as_cs
+      - utf8mb4_uca1400_nopad_ai_ci
+      - utf8mb4_general_ci
+      - utf8mb4_unicode_ci
+      - utf8mb4_unicode_520_ci
+      - utf8mb3_general_ci
+      - utf8mb3_uca1400_ai_ci
+      - latin1_swedish_ci
+      - ascii_general_ci
+    equality:
+      - utf8mb4_uca1400_ai_ci
+      - utf8mb4_uca1400_as_ci
+      - utf8mb4_uca1400_as_cs
+      - utf8mb4_uca1400_nopad_ai_ci
+      - utf8mb4_general_ci
+      - utf8mb4_unicode_ci
+      - utf8mb4_unicode_520_ci
+      - utf8mb3_general_ci
+      - utf8mb3_uca1400_ai_ci
+      - latin1_swedish_ci
+      - ascii_general_ci

@@ -1,0 +1,4 @@
+# allowlist-mariadb.yaml: allowlist.yaml for MariaDB Sources, per version
+# prefix. Written by the pushdown certification suite in vdb-tests. A version
+# not listed allows only comparisons, IN, BETWEEN, IS NULL and LIKE.
+versions: {}
