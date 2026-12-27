@@ -47,8 +47,8 @@ const (
 
 // Helpers of the vdb schema and the catalog.
 var (
-	Time         = storage.Time
-	Namespace    = storage.Namespace
+	Time      = storage.Time
+	Namespace = storage.Namespace
 )
 
 // Settings are what the engine is built from.
