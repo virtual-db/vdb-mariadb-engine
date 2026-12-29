@@ -65,6 +65,12 @@ func (mariadb) ForeignKeyAction(a storage.FKAction) string {
 	return ""
 }
 
+// LockRules: MariaDB checks a locking read against the transaction's snapshot
+// (innodb_snapshot_isolation) and keeps secondary-index locks.
+func (mariadb) LockRules() storage.LockRules {
+	return storage.LockRules{SnapshotIsolation: true, KeepSecondaryLocks: true}
+}
+
 //go:embed proven.yaml
 var provenYAML []byte
 
